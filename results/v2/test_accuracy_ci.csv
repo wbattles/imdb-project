@@ -1,0 +1,6 @@
+,Accuracy,Gain over baseline
+Logistic regression + CatBoost,"68.3% [64.8%, 71.7%]","6.8% [4.1%, 9.7%]"
+Logistic regression,"68.2% [64.8%, 71.5%]","6.7% [3.9%, 9.6%]"
+Ordinal logit,"67.3% [63.9%, 70.7%]","5.8% [2.6%, 9.0%]"
+CatBoost,"67.3% [63.9%, 70.4%]","5.8% [2.9%, 8.6%]"
+v1 final model,"62.4% [58.8%, 65.8%]","0.9% [-1.8%, 3.7%]"

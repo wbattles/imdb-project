@@ -1,0 +1,33 @@
+{
+  "year": 2027,
+  "runtime": 150,
+  "genres": [
+    "Documentary"
+  ],
+  "director": [
+    "nm1622441"
+  ],
+  "writer": [
+    "nm7556828",
+    "new:writer newcomer 1"
+  ],
+  "cast": [
+    "nm5161825",
+    "nm7867358",
+    "nm8062274"
+  ],
+  "composer": [
+    "nm7096836"
+  ],
+  "cinematographer": [
+    "nm5876688"
+  ],
+  "editor": [
+    "nm6142898"
+  ],
+  "producer": [
+    "nm3250747",
+    "nm6041683"
+  ],
+  "p_excellent": 0.9883120553386684
+}

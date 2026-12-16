@@ -1,0 +1,23 @@
+{
+  "source": "https://datasets.imdbws.com/",
+  "built_from": "imdb_raw_2026-12-15",
+  "rows": 5992,
+  "filter_steps": {
+    "career pool: movies with >= 1,000 votes, any year": 49753,
+    "movies with >= 20k votes": 8447,
+    "2000+, runtime and genre known": 6004,
+    "director known": 6004,
+    "lead cast member known": 6000,
+    "has an English-language title (final)": 5992
+  },
+  "year_range": [
+    2000,
+    2026
+  ],
+  "career_pool": {
+    "min_votes": 1000,
+    "movies": 49753,
+    "mean_rating": 6.2312,
+    "smoothing": 3.0
+  }
+}

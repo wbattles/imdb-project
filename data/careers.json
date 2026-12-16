@@ -1,0 +1,9 @@
+{
+  "built_from": "imdb_raw_2026-12-15",
+  "min_votes": 1000,
+  "smoothing": 3.0,
+  "mean_rating": 6.231192088919261,
+  "mean_log_votes": 3.7100151917184423,
+  "credits": 916909,
+  "people": 333756
+}

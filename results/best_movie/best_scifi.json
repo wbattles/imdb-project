@@ -1,0 +1,35 @@
+{
+  "year": 2027,
+  "runtime": 150,
+  "genres": [
+    "Drama",
+    "Sci-Fi",
+    "Thriller"
+  ],
+  "director": [
+    "nm0634240"
+  ],
+  "writer": [
+    "nm2588606",
+    "nm1732981"
+  ],
+  "cast": [
+    "new:cast newcomer 1",
+    "new:cast newcomer 2",
+    "new:cast newcomer 3"
+  ],
+  "composer": [
+    "nm3225654"
+  ],
+  "cinematographer": [
+    "nm1022001"
+  ],
+  "editor": [
+    "nm0375883"
+  ],
+  "producer": [
+    "nm13138131",
+    "nm0634300"
+  ],
+  "p_excellent": 0.8879674623973413
+}
